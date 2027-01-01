@@ -4,7 +4,7 @@ build-backend = "uv_build"
 
 [project]
 name = "cookiecutter-python-package-demo"
-version = "2026.1.0"
+version = "2027.1.0"
 description = "Demo of https://github.com/sgraaf/cookiecutter-python-package."
 authors = [{name = "Steven van de Graaf", email = "steven@vandegraaf.xyz"}]
 readme = "README.md"

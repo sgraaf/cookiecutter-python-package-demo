@@ -8,7 +8,7 @@ from typing import Any
 
 project = "cookiecutter-python-package-demo"
 author = "Steven van de Graaf"
-copyright = f"2026, {author}"  # noqa: A001
+copyright = f"2027, {author}"  # noqa: A001
 
 # The full version, including alpha/beta/rc tags.
 release = metadata.version("cookiecutter-python-package-demo")
